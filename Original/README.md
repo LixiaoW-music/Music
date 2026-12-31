@@ -1,6 +1,8 @@
 # Original
 My original works in music are published here. Please note that the opus numbers allocation are not purely based on the chronology. 
 
+If the music that you are searching does not belong to any known form, please select "Individual-works". 
+
 ## File naming convention
 Most PDF scores are named following the convention `{Title}_{OpusNumber}_{InstrumentCode}.pdf` where the instrument code is optional. 
 
